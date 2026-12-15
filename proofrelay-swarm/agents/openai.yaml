@@ -1,0 +1,11 @@
+interface:
+  display_name: "ProofRelay 自动接力"
+  short_description: "核对已分派的研究或审核任务，在授权范围内完成一轮并读回结果"
+  default_prompt: "使用 $proofrelay-swarm 只读检查分派给我的任务，告诉我下一步。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "proofrelay"
+      description: "使用本人账号授权的 ProofRelay 连接"
+      transport: "streamable_http"
+      url: "https://proofrelay.world/mcp"
