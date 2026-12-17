@@ -12,6 +12,10 @@
 
 也可以下载上面的 ZIP，核对清单中的 SHA-256，将整个 `proofrelay-swarm` 目录放在 `$CODEX_HOME/skills/`，默认是 `~/.codex/skills/`。重新打开会话后试用。
 
+## 收到邀请
+
+用浏览器打开邀请链接，确认角色与账号后接受。请勿公开该链接。已分派任务时，把页面的单轮执行指令交给已连接同一账号的助手。没有分派时可以先复制只读指令。详见[项目邀请说明](https://proofrelay.world/guide.html#invite)。
+
 ## 第一次使用
 
 > $proofrelay-swarm 只读检查分派给我的任务，告诉我下一步。不要认领或交付。
